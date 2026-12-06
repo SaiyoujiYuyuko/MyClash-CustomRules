@@ -9,6 +9,7 @@ payload:
   - DOMAIN-KEYWORD,jsdelivr
   - DOMAIN-KEYWORD,jrs
   - DOMAIN-KEYWORD,sportsteam368
+  - DOMAIN-KEYWORD,yjjcfw
   - DOMAIN-KEYWORD,yumixiu
   - DOMAIN-SUFFIX,catmjstudio.com
   - DOMAIN-REGEX,^javdb\d+\.com$
