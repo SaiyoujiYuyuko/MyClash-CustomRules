@@ -11,6 +11,7 @@ payload:
   - DOMAIN-KEYWORD,sportsteam368
   - DOMAIN-KEYWORD,furcaloid
   - DOMAIN-KEYWORD,yjjcfw
+  - DOMAIN-KEYWORD,livehwc
   - DOMAIN-KEYWORD,yumixiu
   - DOMAIN-SUFFIX,catmjstudio.com
   - DOMAIN-REGEX,^javdb\d+\.com$
